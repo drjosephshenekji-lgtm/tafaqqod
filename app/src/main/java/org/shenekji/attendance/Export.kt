@@ -8,6 +8,9 @@ import java.io.File
 
 object Export {
 
+    /** Shown at the bottom of everything the app produces. */
+    const val CREDIT = "تفقّد — إعداد د. جوزيف جورج شنكجي · dr.josephshenekji@gmail.com"
+
     private fun sharedDir(ctx: Context): File {
         val d = File(ctx.cacheDir, "shared")
         if (!d.exists()) d.mkdirs()
@@ -39,6 +42,8 @@ object Export {
                 sb.append(csv("من أصل")).append(',').append(it.students.size).append('\n')
             }
         }
+        sb.append('\n')
+        sb.append(csv(CREDIT)).append('\n')
         val f = File(sharedDir(ctx), safe(session.title) + ".csv")
         f.writeText(sb.toString(), Charsets.UTF_8)
         return f
@@ -63,7 +68,10 @@ object Export {
             if (s.id.isNotBlank()) sb.append("<div class=\"i\">").append(esc(s.id)).append("</div>")
             sb.append("</div>")
         }
-        sb.append("</div></body></html>")
+        sb.append("</div>")
+        sb.append("<p style=\"font-size:12px;color:#666;margin-top:18px\">")
+        sb.append(esc(CREDIT)).append("</p>")
+        sb.append("</body></html>")
         val f = File(sharedDir(ctx), safe(section.name) + "_QR.html")
         f.writeText(sb.toString(), Charsets.UTF_8)
         return f

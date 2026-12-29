@@ -2,6 +2,18 @@
 <resources>
     <string name="app_name">تفقّد</string>
     <string name="author">إعداد: د. جوزيف جورج شنكجي</string>
+    <string name="author_email">dr.josephshenekji@gmail.com</string>
+    <string name="about">عن التطبيق</string>
+    <string name="about_body">تفقّد — تطبيق مجاني لأخذ الحضور برمز QR، يعمل أوفلاين بالكامل ولا يرسل أي بيانات خارج الهاتف.
+
+إعداد وتطوير:
+د. جوزيف جورج شنكجي
+قسم هندسة التقانة الحيوية — كلية الهندسة التقنية، جامعة حلب
+قسم الكيمياء الحيوية والبيولوجيا الجزيئية — كلية الصيدلة، جامعة المعارف
+
+للتواصل: dr.josephshenekji@gmail.com
+
+رخصة MIT — حرّ للاستخدام في التعليم.</string>
 
     <string name="current_section">الشعبة الحالية</string>
     <string name="manage_sections">إدارة الشُعب والطلاب</string>

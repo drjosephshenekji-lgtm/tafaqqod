@@ -2,6 +2,18 @@
 <resources>
     <string name="app_name">Tafaqqod</string>
     <string name="author">By Dr. Joseph George Shenekji</string>
+    <string name="author_email">dr.josephshenekji@gmail.com</string>
+    <string name="about">About</string>
+    <string name="about_body">Tafaqqod — a free QR attendance app that works fully offline and sends no data off the phone.
+
+Created by:
+Dr. Joseph George Shenekji
+Department of Biotechnology Engineering, Faculty of Technical Engineering, University of Aleppo
+Department of Biochemistry and Molecular Biology, Faculty of Pharmacy, Maaref University of Applied Sciences
+
+Contact: dr.josephshenekji@gmail.com
+
+MIT licence — free to use in education.</string>
 
     <string name="current_section">Current section</string>
     <string name="manage_sections">Sections &amp; students</string>

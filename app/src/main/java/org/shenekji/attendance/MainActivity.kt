@@ -40,6 +40,8 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnSessions).setOnClickListener {
             startActivity(Intent(this, SessionListActivity::class.java))
         }
+        findViewById<Button>(R.id.btnAbout).setOnClickListener { about() }
+        findViewById<TextView>(R.id.tvEmail).setOnClickListener { email() }
         findViewById<Button>(R.id.btnScan).setOnClickListener {
             startSession { id ->
                 startActivity(Intent(this, ScanActivity::class.java).putExtra("sessionId", id))
@@ -77,6 +79,25 @@ class MainActivity : AppCompatActivity() {
             }
             override fun onNothingSelected(p: android.widget.AdapterView<*>?) {}
         }
+    }
+
+    private fun about() {
+        AlertDialog.Builder(this)
+            .setTitle(R.string.about)
+            .setMessage(R.string.about_body)
+            .setPositiveButton(android.R.string.ok, null)
+            .setNeutralButton(R.string.author_email) { _, _ -> email() }
+            .show()
+    }
+
+    /** Opens the user's mail app addressed to the author. */
+    private fun email() {
+        val i = Intent(Intent.ACTION_SENDTO).apply {
+            data = android.net.Uri.parse("mailto:" + getString(R.string.author_email))
+            putExtra(Intent.EXTRA_SUBJECT, getString(R.string.app_name))
+        }
+        runCatching { startActivity(i) }
+            .onFailure { Toast.makeText(this, R.string.author_email, Toast.LENGTH_LONG).show() }
     }
 
     private fun current(): Section? {

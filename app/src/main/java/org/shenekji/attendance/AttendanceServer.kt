@@ -99,7 +99,7 @@ text-align:center;font-size:17px}
 text-align:center}
 footer{margin-top:18px;font-size:12px;color:#7c8c85;text-align:center}
 </style></head><body><div class="card">$body
-<footer>تفقّد — د. جوزيف جورج شنكجي</footer></div></body></html>"""
+<footer>تفقّد — د. جوزيف جورج شنكجي<br>dr.josephshenekji@gmail.com</footer></div></body></html>"""
 
     private fun html(s: String): Response =
         NanoHTTPD.newFixedLengthResponse(Response.Status.OK, "text/html; charset=utf-8", s)

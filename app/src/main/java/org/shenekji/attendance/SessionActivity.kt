@@ -86,6 +86,7 @@ class SessionActivity : AppCompatActivity() {
             sb.append("\nالغائبون (").append(absent.size).append("):\n")
             absent.forEachIndexed { i, st -> sb.append(i + 1).append(". ").append(st.name).append('\n') }
         }
+        sb.append('\n').append(Export.CREDIT).append('\n')
         val i = android.content.Intent(android.content.Intent.ACTION_SEND).apply {
             type = "text/plain"
             putExtra(android.content.Intent.EXTRA_SUBJECT, session.title)
