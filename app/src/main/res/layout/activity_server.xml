@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView
+        android:id="@+id/tvHint"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/server_hint" android:textSize="14sp"
+        android:gravity="center" android:paddingBottom="8dp" />
+    <ImageView
+        android:id="@+id/ivQr"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1.2" android:adjustViewBounds="true"
+        android:contentDescription="@string/server_mode" />
+    <TextView
+        android:id="@+id/tvUrl"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:textStyle="bold" android:padding="6dp"
+        android:textIsSelectable="true" />
+    <TextView
+        android:id="@+id/tvCount"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:textSize="18sp" android:textStyle="bold" />
+    <ListView
+        android:id="@+id/list"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" />
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/server_off" android:minHeight="52dp" />
+</LinearLayout>

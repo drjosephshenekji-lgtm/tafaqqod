@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تفقّد</string>
+    <string name="author">إعداد: د. جوزيف جورج شنكجي</string>
+
+    <string name="current_section">الشعبة الحالية</string>
+    <string name="manage_sections">إدارة الشُعب والطلاب</string>
+    <string name="qr_sheet">توليد رموز QR للطلاب</string>
+    <string name="scan_mode">مسح رموز الطلاب بالكاميرا</string>
+    <string name="server_mode">الطلاب يمسحون رمزي (شبكة محلية)</string>
+    <string name="sessions">سجلات التفقّد والتصدير</string>
+
+    <string name="add_section">إضافة شعبة</string>
+    <string name="section_name">اسم الشعبة (مثال: كيمياء سريرية – السنة الثالثة)</string>
+    <string name="students_count">عدد الطلاب: %1$d</string>
+    <string name="add_student">إضافة طالب</string>
+    <string name="import_csv">استيراد CSV</string>
+    <string name="student_name">اسم الطالب</string>
+    <string name="student_id">الرقم الجامعي (اختياري)</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="confirm_delete">تأكيد الحذف؟</string>
+
+    <string name="present_count">الحاضرون: %1$d</string>
+    <string name="start_session">بدء جلسة تفقّد جديدة</string>
+    <string name="session_title">عنوان الجلسة (مثال: محاضرة 29/12)</string>
+    <string name="export_csv">تصدير CSV</string>
+    <string name="share">إرسال / مشاركة</string>
+    <string name="no_sections">لا توجد شُعب بعد. أضف شعبة أولاً.</string>
+    <string name="scan_hint">وجّه الكاميرا إلى رمز الطالب</string>
+    <string name="already_marked">مسجّل مسبقاً: %1$s</string>
+    <string name="marked">تم تسجيل: %1$s</string>
+    <string name="unknown_qr">رمز غير تابع للتطبيق</string>
+    <string name="server_hint">اطلب من الطلاب الاتصال بنقطة اتصال هاتفك (Hotspot) أو بنفس شبكة Wi-Fi، ثم مسح هذا الرمز</string>
+    <string name="server_off">إيقاف الخادم</string>
+    <string name="no_wifi">لا توجد شبكة محلية. شغّل نقطة الاتصال (Hotspot) أو اتصل بشبكة Wi-Fi ثم أعد المحاولة.</string>
+    <string name="qr_share_hint">احفظ الصفحة أو أرسلها للطلاب ليطبع كل طالب رمزه</string>
+    <string name="open_session">فتح</string>
+    <string name="camera_needed">يحتاج التطبيق إذن الكاميرا للمسح</string>
+    <string name="no_students">لا يوجد طلاب في هذه الشعبة بعد</string>
+    <string name="finish_session">إنهاء وعرض جدول التفقّد</string>
+</resources>

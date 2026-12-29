@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tafaqqod</string>
+    <string name="author">By Dr. Joseph George Shenekji</string>
+
+    <string name="current_section">Current section</string>
+    <string name="manage_sections">Sections &amp; students</string>
+    <string name="qr_sheet">Generate student QR codes</string>
+    <string name="scan_mode">Scan student codes with camera</string>
+    <string name="server_mode">Students scan my QR (local network)</string>
+    <string name="sessions">Attendance records &amp; export</string>
+
+    <string name="add_section">Add section</string>
+    <string name="section_name">Section name</string>
+    <string name="students_count">Students: %1$d</string>
+    <string name="add_student">Add student</string>
+    <string name="import_csv">Import CSV</string>
+    <string name="student_name">Student name</string>
+    <string name="student_id">University ID (optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="confirm_delete">Confirm delete?</string>
+
+    <string name="present_count">Present: %1$d</string>
+    <string name="start_session">Start new attendance session</string>
+    <string name="session_title">Session title</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="share">Send / share</string>
+    <string name="no_sections">No sections yet. Add one first.</string>
+    <string name="scan_hint">Point the camera at a student code</string>
+    <string name="already_marked">Already recorded: %1$s</string>
+    <string name="marked">Recorded: %1$s</string>
+    <string name="unknown_qr">This QR is not from the app</string>
+    <string name="server_hint">Ask students to join your hotspot or the same Wi-Fi, then scan this code</string>
+    <string name="server_off">Stop server</string>
+    <string name="no_wifi">No local network. Turn on your hotspot or join Wi-Fi and try again.</string>
+    <string name="qr_share_hint">Save or send this page so each student can print their code</string>
+    <string name="open_session">Open</string>
+    <string name="camera_needed">Camera permission is required</string>
+    <string name="no_students">No students in this section yet</string>
+    <string name="finish_session">Finish and show the table</string>
+</resources>
