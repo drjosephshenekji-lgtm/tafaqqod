@@ -8,7 +8,7 @@
 
 لا إنترنت · لا حساب · لا مفتاح API · لا إعلانات · البيانات لا تغادر الهاتف
 
-إعداد: **د. جوزيف جورج شنكجي** — قسم هندسة التقانة الحيوية، جامعة حلب
+إعداد: **د. جوزيف جورج شنكجي** دكتوراه في هندسة التقانات الحيوية 
 
 [![Build APK](https://github.com/drjosephshenekji-lgtm/tafaqqod/actions/workflows/build.yml/badge.svg)](https://github.com/drjosephshenekji-lgtm/tafaqqod/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
